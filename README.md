@@ -32,7 +32,7 @@ An engaging, fast-paced party game built for web and mobile web. Gather your fri
 ## ⌨️ Gestures & Controls
 
 * **Tap & Pass:** Optimized single-device interface for seamless handoffs.
-* **Quick Toggle:** Tap four times rapidly on the bottom footer section to enable developer debug mode during a round (reveals the Imposter identity or secret word).
+* **Quick Toggle:** Tap four times rapidly on the bottom footer section (FIND THE IMPOSTER) to enable developer debug mode during a round (reveals the Imposter identity or secret word).
 
 ---
 
