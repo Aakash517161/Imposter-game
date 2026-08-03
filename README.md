@@ -3,7 +3,11 @@
 An engaging, fast-paced party game built for web and mobile web. Gather your friends around a single device or play together locally to uncover who among you is the Imposter!
 
 ---
+## 📱 Preview
 
+<p align="center">
+  <img src="Screenshot.png" alt="Imposter Word Game Preview" width="350" />
+</p>
 ## 🎮 How the Game Works
 
 1. **Player Setup:** Enter the names of all players participating in the round.
